@@ -4,6 +4,7 @@ import { useLanguage } from '../context/LanguageContext'
 import ClaudeCodeArticle from '../components/articles/ClaudeCodeArticle'
 import JobSearchAgentArticle from '../components/articles/JobSearchAgentArticle'
 import LocalAiAgentArticle from '../components/articles/LocalAiAgentArticle'
+import SecondBrainLlmWikiArticle from '../components/articles/SecondBrainLlmWikiArticle'
 
 interface ArticlePageProps {
   article: Article
@@ -11,6 +12,7 @@ interface ArticlePageProps {
 }
 
 const ARTICLE_COMPONENTS: Record<string, ComponentType> = {
+  'second-brain-arquitetura-llm-wiki': SecondBrainLlmWikiArticle,
   'construi-um-agente-que-busca-vagas-diariamente': JobSearchAgentArticle,
   'como-usar-claude-code-gratuitamente': ClaudeCodeArticle,
   'construindo-agente-ia-local-pydanticai-ollama': LocalAiAgentArticle,

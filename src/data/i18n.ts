@@ -149,6 +149,17 @@ export const translations = {
       subtitle: 'Artigos sobre meus aprendizados, descobertas e reflexões.',
       items: [
         {
+          slug: 'second-brain-arquitetura-llm-wiki',
+          title: 'Parei de navegar em pastas no Obsidian: meu Second Brain com LLM Wiki',
+          summary:
+            'Como organizei notas do Notion, projetos do GitHub e conversas com agentes em um Second Brain versionado no Git seguindo a arquitetura de LLM Wiki do Andrej Karpathy.',
+          readTime: '4 min de leitura',
+          date: 'Dezembro de 2026',
+          author: 'João Francisco',
+          coverImage: asset('second-brain-llm-wiki-cover.png'),
+          topicLabel: 'Agentes & Automação',
+        },
+        {
           slug: 'construi-um-agente-que-busca-vagas-diariamente',
           title: 'Construí um agente que busca vagas para mim diariamente',
           summary:
@@ -333,6 +344,17 @@ export const translations = {
       title: 'How I think.',
       subtitle: 'Articles about my learnings, discoveries, and technical notes.',
       items: [
+        {
+          slug: 'second-brain-arquitetura-llm-wiki',
+          title: 'I stopped browsing folders in Obsidian: my Second Brain with LLM Wiki',
+          summary:
+            'How I unified Notion notes, GitHub projects, and agent conversations into a Git-versioned Second Brain using Andrej Karpathy’s LLM Wiki architecture.',
+          readTime: '4 min read',
+          date: 'December 2026',
+          author: 'João Francisco',
+          coverImage: asset('second-brain-llm-wiki-cover.png'),
+          topicLabel: 'Agents & Automation',
+        },
         {
           slug: 'construi-um-agente-que-busca-vagas-diariamente',
           title: 'I built an agent that searches jobs for me daily',

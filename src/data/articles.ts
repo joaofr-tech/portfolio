@@ -14,6 +14,18 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: 'second-brain-arquitetura-llm-wiki',
+    title: 'Parei de navegar em pastas no Obsidian: meu Second Brain com LLM Wiki',
+    summary:
+      'Como organizei notas do Notion, projetos do GitHub e conversas com agentes em um Second Brain versionado no Git seguindo a arquitetura de LLM Wiki do Andrej Karpathy.',
+    readTime: '4 min de leitura',
+    date: 'Dezembro de 2026',
+    author: 'João Francisco',
+    coverImage: asset('second-brain-llm-wiki-cover.png'),
+    topic: 'agentes',
+    topicLabel: 'Agentes & Automação',
+  },
+  {
     slug: 'construi-um-agente-que-busca-vagas-diariamente',
     title: 'Construí um agente que busca vagas para mim diariamente',
     summary:
