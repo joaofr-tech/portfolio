@@ -57,7 +57,7 @@ export const translations = {
         kicker: 'destaque / aplicação web',
         title: 'VagaUm — Vagas de Estágio em TI e Currículo sob Medida',
         description:
-          'Plataforma web que reúne vagas de estágio e trainee em TI de oito sites, com foco em Minas Gerais e trabalho remoto. Um pipeline em Python coleta os anúncios, remove repetidos e encerrados e grava tudo em PostgreSQL. Com uma conta gratuita, o estudante vê as tecnologias mais pedidas e gera com IA um currículo para cada vaga, só com a experiência que cadastrou.',
+          'Plataforma gratuita para quem busca o primeiro estágio em TI. Reúne vagas remotas e de Minas Gerais publicadas em oito sites, mostra as tecnologias mais pedidas e gera um currículo sob medida para cada vaga, sem inventar experiência. Um pipeline em Python coleta os anúncios e elimina os repetidos, e uma API em Node.js usa IA para comparar cada vaga com o perfil do candidato.',
         tags: ['Engenharia de Dados', 'Python', 'Supabase & PostgreSQL', 'Node.js', 'IA Generativa'],
         appBtn: 'Acessar o VagaUm',
       },
@@ -253,7 +253,7 @@ export const translations = {
         kicker: 'featured / web app',
         title: 'VagaUm — Tech Internship Openings and Tailored Resumes',
         description:
-          'Web platform that gathers tech internship and trainee openings from eight job sites, focused on Minas Gerais (Brazil) and remote roles. A Python pipeline collects the listings, removes duplicates and closed positions, and stores everything in PostgreSQL. With a free account, students see the most requested technologies and use AI to generate a resume for each opening, based only on the experience they entered.',
+          'Free platform for students looking for their first tech internship. It gathers remote and Minas Gerais (Brazil) openings from eight job sites, shows the most in-demand technologies, and builds a tailored resume for each opening without making up experience. A Python pipeline collects the listings and removes duplicates, and a Node.js API uses AI to compare each opening with the candidate’s profile.',
         tags: ['Data Engineering', 'Python', 'Supabase & PostgreSQL', 'Node.js', 'Generative AI'],
         appBtn: 'Open VagaUm',
       },
