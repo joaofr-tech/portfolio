@@ -54,12 +54,12 @@ export const translations = {
       description:
         'Estudante de Engenharia de Software na PUC Minas. Construo serviços com Spring Boot e interfaces em JavaScript, com foco no fluxo de dados em pipelines e em automação com agentes.',
       featured: {
-        kicker: 'destaque / agente autônomo',
-        title: 'EstágioBot AI — Agente Autônomo para Busca de Vagas',
+        kicker: 'destaque / aplicação web',
+        title: 'VagaUm — Vagas de Estágio em TI e Currículo sob Medida',
         description:
-          'Agente construído com o Google Antigravity CLI para varrer vagas de estágio em tecnologia. Ele filtra oportunidades por requisitos técnicos, registra as métricas em um painel local e envia alertas por e-mail quando encontra novas posições.',
-        tags: ['Agentes de IA', 'Google Antigravity CLI', 'Node.js', 'React', 'PowerShell'],
-        repoBtn: 'Repositório no GitHub',
+          'Plataforma web que reúne vagas de estágio e trainee em TI de oito sites, com foco em Minas Gerais e trabalho remoto. Um pipeline em Python coleta os anúncios, remove repetidos e encerrados e grava tudo em PostgreSQL. Com uma conta gratuita, o estudante vê as tecnologias mais pedidas e gera com IA um currículo para cada vaga, só com a experiência que cadastrou.',
+        tags: ['Engenharia de Dados', 'Python', 'Supabase & PostgreSQL', 'Node.js', 'IA Generativa'],
+        appBtn: 'Acessar o VagaUm',
       },
     },
     about: {
@@ -250,12 +250,12 @@ export const translations = {
       description:
         'Software Engineering student at PUC Minas. I build services with Spring Boot and interfaces in JavaScript, focusing on data pipelines and agent automation.',
       featured: {
-        kicker: 'featured / autonomous agent',
-        title: 'EstágioBot AI — Autonomous Agent for Job Hunting',
+        kicker: 'featured / web app',
+        title: 'VagaUm — Tech Internship Openings and Tailored Resumes',
         description:
-          'Agent built with Google Antigravity CLI to crawl tech internship openings. It filters opportunities by technical criteria, logs metrics to a local dashboard, and sends email alerts when new positions appear.',
-        tags: ['AI Agents', 'Google Antigravity CLI', 'Node.js', 'React', 'PowerShell'],
-        repoBtn: 'Repository on GitHub',
+          'Web platform that gathers tech internship and trainee openings from eight job sites, focused on Minas Gerais (Brazil) and remote roles. A Python pipeline collects the listings, removes duplicates and closed positions, and stores everything in PostgreSQL. With a free account, students see the most requested technologies and use AI to generate a resume for each opening, based only on the experience they entered.',
+        tags: ['Data Engineering', 'Python', 'Supabase & PostgreSQL', 'Node.js', 'Generative AI'],
+        appBtn: 'Open VagaUm',
       },
     },
     about: {

@@ -10,7 +10,7 @@ export function HeroSection() {
         <h1>{t.hero.headline}</h1>
         <p className="hero-desc">{t.hero.description}</p>
 
-        {/* Featured Card: EstágioBot AI */}
+        {/* Featured Card: VagaUm */}
         <article className="featured-card">
           <div className="featured-kicker mono">
             {t.hero.featured.kicker}
@@ -28,15 +28,15 @@ export function HeroSection() {
 
           <div>
             <a
-              href="https://github.com/joaofr-tech/estagio-bot-ai"
+              href="https://vagaum.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-action btn-action-primary"
             >
               <span className="material-symbols-outlined" style={{ fontSize: '16px' }} aria-hidden="true">
-                code
+                open_in_new
               </span>
-              <span>{t.hero.featured.repoBtn}</span>
+              <span>{t.hero.featured.appBtn}</span>
             </a>
           </div>
         </article>

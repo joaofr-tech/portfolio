@@ -133,19 +133,19 @@ export default function JobSearchAgentArticle() {
         </li>
       </ol>
 
-      <h2>Código fonte e arquitetura</h2>
+      <h2>Onde ver o projeto hoje</h2>
 
       <p>
-        O repositório do projeto com o código e arquitetura detalhada está disponível no meu GitHub:
+        O agente evoluiu e virou o VagaUm, uma plataforma aberta a outros estudantes:
         <br />
         <a
-          href="https://github.com/joaofr-tech/estagio-bot-ai"
+          href="https://vagaum.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="artigo-link-externo"
         >
           <span className="material-symbols-outlined" aria-hidden="true">link</span>
-          <span>https://github.com/joaofr-tech/estagio-bot-ai</span>
+          <span>https://vagaum.vercel.app/</span>
           <span className="material-symbols-outlined link-icon" aria-hidden="true">open_in_new</span>
         </a>
       </p>
